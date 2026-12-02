@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NUVO | Garrafa térmica que mantém gelado por 24h</title>
+<meta name="description" content="Garrafa térmica NUVO em aço inox: 24h gelado, 12h quente, à prova de vazamento. Frete grátis.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eef1ec">
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/js/lenis.css">
+<style>
+@font-face{font-family:Manrope;src:url(assets/fonts/manrope-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--bg:#eef1ec;--ink:#101511;--mut:#68706a;--acc:#2f6b4f;--tint:#2f6b4f;--pad:clamp(18px,5vw,60px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+section{position:relative;overflow-x:clip}
+.wrap{width:min(1200px,100%);margin-inline:auto;padding-inline:var(--pad)}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}.wi{display:inline-block}
+h1,h2{font-weight:800;letter-spacing:-.045em;line-height:.95}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 30px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;transition:background .4s,box-shadow .4s}
+.btn:hover{background:var(--tint);box-shadow:0 16px 40px -14px var(--tint)}
+header{position:fixed;inset:0 0 auto;z-index:40;mix-blend-mode:difference;color:#fff}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;font-weight:700}
+.nav b{letter-spacing:.3em;font-size:1.1rem}
+.nav a.buy{font-size:.9rem;border-bottom:1px solid currentColor}
+/* hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:90px 0 40px;overflow:hidden}
+.hero h1{font-size:clamp(4rem,20vw,17rem);position:absolute;inset:0 0 8%;display:flex;align-items:center;justify-content:center;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(16,21,17,.14);z-index:0;pointer-events:none}
+.bottle{position:relative;z-index:1;width:min(420px,78vw);aspect-ratio:3/4;border-radius:220px 220px 40px 40px;overflow:hidden;background:var(--tint);box-shadow:0 60px 80px -40px rgba(16,21,17,.5);transition:background .6s}
+.bottle img{width:100%;height:100%;object-fit:cover;mix-blend-mode:luminosity;opacity:.9}
+.bottle:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.25),transparent 30%,transparent 70%,rgba(0,0,0,.25))}
+.tagline{position:relative;z-index:1;margin-top:28px}
+.tagline p{font-size:clamp(1.1rem,2.4vw,1.5rem);font-weight:600}
+.swatches{display:flex;gap:10px;justify-content:center;margin-top:16px}
+.swatches button{width:30px;height:30px;border-radius:50%;border:3px solid var(--bg);outline:1.5px solid transparent;cursor:pointer;transition:outline-color .3s,transform .3s}
+.swatches button.on{outline-color:var(--ink);transform:scale(1.1)}
+/* três números */
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid rgba(16,21,17,.12)}
+.nums div{padding:clamp(26px,5vw,56px) 10px;text-align:center}
+.nums div+div{border-left:1px solid rgba(16,21,17,.12)}
+.nums b{display:block;font-size:clamp(2.6rem,8vw,6rem);font-weight:800;letter-spacing:-.05em;line-height:1}
+.nums small{color:var(--mut);font-weight:600}
+/* imagem cheia */
+.full{height:min(110vh,900px);overflow:hidden;background:#cfd6cf}
+.full img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover}
+.full span{position:absolute;left:var(--pad);bottom:var(--pad);color:#fff;font-size:clamp(2rem,6vw,4.6rem);font-weight:800;letter-spacing:-.04em;line-height:1;text-shadow:0 10px 40px rgba(0,0,0,.35)}
+/* galeria horizontal */
+.strip{padding:clamp(70px,10vw,130px) 0;overflow:hidden}
+.strip h2{font-size:clamp(2.2rem,6vw,4.6rem);padding-inline:var(--pad);margin-bottom:40px}
+.row{display:flex;gap:16px;width:max-content;padding-inline:var(--pad)}
+.row figure{width:clamp(240px,32vw,420px);aspect-ratio:4/5;border-radius:28px;overflow:hidden;flex:none;background:#cfd6cf}
+.row img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.row figure:hover img{transform:scale(1.06)}
+.row figcaption{display:none}
+/* specs */
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-bottom:clamp(70px,10vw,120px)}
+.spec{background:#fff;border-radius:24px;padding:26px 22px}
+.spec svg{color:var(--tint);transition:color .6s}
+.spec b{display:block;margin-top:14px;font-size:1.05rem}
+.spec small{color:var(--mut)}
+/* compra */
+.buy-s{background:var(--ink);color:#fff;border-radius:40px 40px 0 0;padding:clamp(60px,9vw,110px) 0}
+.buy-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:center}
+.buy-s .ph{aspect-ratio:1;border-radius:32px;overflow:hidden;background:#222}
+.buy-s .ph img{width:100%;height:100%;object-fit:cover}
+.buy-s h2{font-size:clamp(2.4rem,6vw,4.4rem)}
+.price{display:flex;align-items:baseline;gap:14px;margin:22px 0 6px}
+.price b{font-size:clamp(2.4rem,5vw,3.4rem);font-weight:800;letter-spacing:-.04em}
+.price s{color:#8a918b}
+.size{display:flex;gap:8px;margin:22px 0}
+.size button{flex:1;padding:14px 8px;border-radius:14px;border:1px solid #333a34;background:none;color:#fff;font:700 .92rem Manrope;cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.size button.on{background:#fff;color:var(--ink);border-color:#fff}
+.buy-s .btn{background:#fff;color:var(--ink);width:100%}
+.buy-s .btn:hover{background:var(--tint);color:#fff}
+.perks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-size:.86rem;color:#a7aea8}
+footer{background:var(--ink);color:#8a918b;text-align:center;padding:30px 0 40px;font-size:.84rem;border-top:1px solid #222}
+.previa{font-size:.74rem;opacity:.7;margin-top:8px}
+@media (max-width:860px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}.buy-g{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><b>NUVO</b><a class="buy" href="#comprar">Comprar</a></div></header>
+<main>
+<section class="hero" id="topo">
+ <h1 aria-hidden="true">NUVO</h1>
+ <div>
+  <div id="bwrap"><div class="bottle" id="bottle"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=75" alt="Garrafa térmica NUVO" fetchpriority="high"></div></div>
+  <div class="tagline">
+   <p data-split data-now data-delay=".3">Gelada o dia inteiro. Bonita a vida inteira.</p>
+   <div class="swatches" id="sw" aria-label="Cores"><button class="on" style="background:#2f6b4f" data-c="#2f6b4f" aria-label="Verde musgo"></button><button style="background:#1f2a44" data-c="#1f2a44" aria-label="Azul noite"></button><button style="background:#c9705a" data-c="#c9705a" aria-label="Terracota"></button><button style="background:#d9d4c7" data-c="#bdb5a2" aria-label="Areia"></button></div>
+  </div>
+ </div>
+</section>
+
+<section class="nums" data-stagger>
+ <div><b data-count="24" data-suffix="h">0</b><small>gelada</small></div>
+ <div><b data-count="12" data-suffix="h">0</b><small>quente</small></div>
+ <div><b data-count="100" data-suffix="%">0</b><small>à prova de vazamento</small></div>
+</section>
+
+<section class="full"><img data-parallax="10" src="https://images.unsplash.com/photo-1625708458528-802ec79b1ed8?auto=format&fit=crop&w=1800&q=70" alt="Três garrafas NUVO" loading="lazy"><span data-split>Leve para<br>qualquer lugar.</span></section>
+
+<section class="strip">
+ <h2 data-split>Feita para a sua rotina.</h2>
+ <div class="row" id="row">
+  <figure><img src="https://images.unsplash.com/photo-1586277419671-f34cf56500a0?auto=format&fit=crop&w=800&q=70" alt="Garrafa na mesa" loading="lazy"></figure>
+  <figure><img src="https://images.unsplash.com/photo-1544003484-3cd181d17917?auto=format&fit=crop&w=800&q=70" alt="Copo de aço inox" loading="lazy"></figure>
+  <figure><img src="https://images.unsplash.com/photo-1605714312496-01e90cb509cc?auto=format&fit=crop&w=800&q=70" alt="Garrafa branca" loading="lazy"></figure>
+  <figure><img src="https://images.unsplash.com/photo-1530711654140-23ef9ad45094?auto=format&fit=crop&w=800&q=70" alt="Garrafa verde ao ar livre" loading="lazy"></figure>
+ </div>
+</section>
+
+<section class="wrap specs" data-stagger>
+ <div class="spec"><svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6"/></svg><b>Parede dupla</b><small>Isolamento a vácuo</small></div>
+ <div class="spec"><svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" stroke="currentColor" stroke-width="1.6"/></svg><b>Aço inox 304</b><small>Sem BPA, sem gosto</small></div>
+ <div class="spec"><svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M7 3h10v4H7zM9 7v14h6V7" stroke="currentColor" stroke-width="1.6"/></svg><b>Tampa vedada</b><small>Vai na mochila</small></div>
+ <div class="spec"><svg width="28" height="28" fill="none" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0zM12 8v4l3 2" stroke="currentColor" stroke-width="1.6"/></svg><b>Garantia 1 ano</b><small>Troca sem burocracia</small></div>
+</section>
+
+<section class="buy-s" id="comprar">
+ <div class="wrap buy-g">
+  <div class="ph rv"><img data-scale-in src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=70" alt="Garrafa NUVO" loading="lazy"></div>
+  <div>
+   <h2 data-split>Sua NUVO.</h2>
+   <div class="price rv"><b id="pr">R$ 149</b><s id="ps">R$ 199</s></div>
+   <p class="rv" style="color:#a7aea8">ou 3x sem juros · frete grátis</p>
+   <div class="size rv" id="size"><button class="on" data-p="149" data-o="199">500 ml</button><button data-p="179" data-o="239">750 ml</button><button data-p="209" data-o="279">1 L</button></div>
+   <a class="btn rv" href="#comprar" data-magnetic>Comprar agora</a>
+   <div class="perks rv"><span>🚚 Frete grátis</span><span>↩ 30 dias para trocar</span><span>🔒 Compra segura</span></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><p>NUVO © <span id="y"></span></p><p class="previa">Prévia de layout: produto, fotos e preços ilustrativos.</p></footer>
+
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/ScrollTrigger.min.js"></script>
+<script src="assets/js/lenis.min.js"></script>
+<script src="assets/js/core.js"></script>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+document.querySelectorAll('#sw button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#sw button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.documentElement.style.setProperty('--tint',b.dataset.c);document.getElementById('bottle').style.background=b.dataset.c});
+document.querySelectorAll('#size button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#size button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('pr').textContent='R$ '+b.dataset.p;document.getElementById('ps').textContent='R$ '+b.dataset.o});
+if(window.gsap&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ gsap.from('#bottle',{y:120,rotate:-8,opacity:0,duration:1.4,ease:'power4.out'});
+ gsap.to('#bwrap',{y:-80,rotate:6,scale:.92,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.to('.hero h1',{xPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+ gsap.to('#row',{x:()=>-(document.getElementById('row').scrollWidth-innerWidth),ease:'none',scrollTrigger:{trigger:'.strip',start:'top 70%',end:'bottom 20%',scrub:1,invalidateOnRefresh:true}});
+}
+</script>
+</body>
+</html>
